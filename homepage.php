@@ -25,7 +25,7 @@
         <div class="row g-4">
             <div class="col-sm-6 col-lg-3">
                 <div class="card h-100 shadow-sm border-0">
-                    <img src="/mdb/img/apex.jpg" class="card-img-top" alt="Abstract Painting" style="height: 220px; object-fit: cover;">
+                    <img src="img/apex.svg.jpg" class="card-img-top" alt="Abstract Painting" style="height: 220px; object-fit: cover;">
                     <div class="card-body">
                         <h5 class="card-title">Abstract Painting</h5>
                         <p class="card-text text-muted">UGX 250,000</p>
@@ -34,9 +34,7 @@
             </div>
             <div class="col-sm-6 col-lg-3">
                 <div class="card h-100 shadow-sm border-0">
-                    <img src="jpg" class="card-img-top" alt="Wood Sculpture" style="height: 220px; object-fit: cover;">
-
-                    
+                    <img src="img/3d.svg.png" class="card-img-top" alt="Wood Sculpture" style="height: 220px; object-fit: cover;">
                     <div class="card-body">
                         <h5 class="card-title">Wood Sculpture</h5>
                         <p class="card-text text-muted">UGX 400,000</p>
@@ -45,18 +43,16 @@
             </div>
             <div class="col-sm-6 col-lg-3">
                 <div class="card h-100 shadow-sm border-0">
-                    <img src="/mdb/img/art2.jpg" class="card-img-top" alt="Jewelry" style="height: 220px; object-fit: cover;">
+                    <img src="img/that.png" class="card-img-top" alt="Jewelry" style="height: 220px; object-fit: cover;">
                     <div class="card-body">
                         <h5 class="card-title">Jewelry</h5>
                         <p class="card-text text-muted">UGX 150,000</p>
                     </div>
                 </div>
             </div>
-            <div class="col-sm-6 col-lg-3">images/sculpture.
+            <div class="col-sm-6 col-lg-3">
                 <div class="card h-100 shadow-sm border-0">
-                    <img src="img/art2.jpg" class="card-img-top" alt="Sketch Drawings" style="height: 220px; object-fit: cover;">
-
-
+                    <img src="img/thumb (1).jpg" class="card-img-top" alt="Sketch Drawings" style="height: 220px; object-fit: cover;">
                     <div class="card-body">
                         <h5 class="card-title">Sketch Drawings</h5>
                         <p class="card-text text-muted">UGX 800,000</p>

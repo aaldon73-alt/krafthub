@@ -8,9 +8,9 @@
     <div class="row g-4">
         <?php
         $products = [
-            ["id"=>1,"name"=>"Painting","price"=>200000,"image"=>"img/apex.jpg"],
-            ["id"=>2,"name"=>"Sculpture","price"=>350000,"image"=>"img/sculpture.jpg"],
-            ["id"=>3,"name"=>"Jewelry","price"=>80000,"image"=>"img/jewelry.jpg"]
+            ["id"=>1,"name"=>"Painting","price"=>200000,"image"=>"img/apex.svg.jpg"],
+            ["id"=>2,"name"=>"Sculpture","price"=>350000,"image"=>"img/3d.svg.png"],
+            ["id"=>3,"name"=>"Jewelry","price"=>80000,"image"=>"img/that.png"]
         ];
 
         foreach($products as $p){

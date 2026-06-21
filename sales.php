@@ -108,7 +108,7 @@
 <!-- Left Column: Image Gallery -->
 <div class="lg:col-span-7 flex flex-col space-y-8">
 <div class="bg-surface-container-low aspect-[3/4] overflow-hidden">
-<img alt="Main Artwork" class="w-full h-full object-cover" data-alt="Stunning oil painting on canvas featuring abstract expressions of a sunset over the Nile, warm amber and deep violet tones with heavy impasto texture" src="./img/apex .svg.jpg"/>
+<img alt="Main Artwork" class="w-full h-full object-cover" data-alt="Stunning oil painting on canvas featuring abstract expressions of a sunset over the Nile, warm amber and deep violet tones with heavy impasto texture" src="./img/apex.svg.jpg"/>
 </div>
 <!-- Thumbnail Row -->
 <div class="flex space-x-4 overflow-x-auto no-scrollbar pb-2">
